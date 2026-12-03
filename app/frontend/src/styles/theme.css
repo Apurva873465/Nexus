@@ -1,0 +1,108 @@
+/* =====================================================================
+   Nexus desktop — design tokens
+   Dark is the default; `:root[data-theme="light"]` overrides the palette.
+   ===================================================================== */
+
+:root {
+  /* Palette — dark (default) */
+  --bg-0: #0b0e14;
+  --bg-1: #11151f;
+  --bg-2: #161b28;
+  --bg-3: #1d2434;
+  --bg-hover: #202839;
+  --bg-active: #27304a;
+
+  --surface: #141926;
+  --surface-raised: #1a2131;
+  --border: #262f45;
+  --border-strong: #333f5c;
+
+  --text-0: #eef2fb;
+  --text-1: #b9c2da;
+  --text-2: #7f8aa8;
+  --text-inverse: #0b0e14;
+
+  --accent: #5b8cff;
+  --accent-hover: #6f9bff;
+  --accent-soft: rgba(91, 140, 255, 0.16);
+  --accent-border: rgba(91, 140, 255, 0.42);
+
+  --success: #35c88a;
+  --success-soft: rgba(53, 200, 138, 0.14);
+  --warning: #e6b450;
+  --warning-soft: rgba(230, 180, 80, 0.15);
+  --danger: #f2617a;
+  --danger-soft: rgba(242, 97, 122, 0.15);
+  --info: #4cc2d6;
+  --info-soft: rgba(76, 194, 214, 0.14);
+
+  /* Elevated ambient shadow + focus ring */
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-2: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --ring: 0 0 0 3px var(--accent-soft);
+
+  /* Geometry */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "Cascadia Code", "Fira Code", "Consolas", monospace;
+  --fs-xs: 11px;
+  --fs-sm: 12.5px;
+  --fs-md: 14px;
+  --fs-lg: 16px;
+  --fs-xl: 20px;
+  --fs-2xl: 26px;
+
+  --sidebar-width: 232px;
+  --topbar-height: 56px;
+  --content-max: 1180px;
+
+  --transition: 140ms ease;
+}
+
+:root[data-theme="light"] {
+  --bg-0: #f4f6fb;
+  --bg-1: #eef1f8;
+  --bg-2: #ffffff;
+  --bg-3: #f7f9fe;
+  --bg-hover: #e9edf7;
+  --bg-active: #dce4f7;
+
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --border: #dde3f0;
+  --border-strong: #c4cee4;
+
+  --text-0: #131824;
+  --text-1: #3d465c;
+  --text-2: #6b7590;
+  --text-inverse: #ffffff;
+
+  --accent: #3d6fe6;
+  --accent-hover: #2f5fd0;
+  --accent-soft: rgba(61, 111, 230, 0.12);
+  --accent-border: rgba(61, 111, 230, 0.4);
+
+  --success: #1f9d6b;
+  --success-soft: rgba(31, 157, 107, 0.12);
+  --warning: #b77f14;
+  --warning-soft: rgba(183, 127, 20, 0.13);
+  --danger: #d63b57;
+  --danger-soft: rgba(214, 59, 87, 0.12);
+  --info: #1d90a6;
+  --info-soft: rgba(29, 144, 166, 0.12);
+
+  --shadow-1: 0 1px 2px rgba(20, 30, 60, 0.08);
+  --shadow-2: 0 10px 30px rgba(20, 30, 60, 0.14);
+  --ring: 0 0 0 3px var(--accent-soft);
+}

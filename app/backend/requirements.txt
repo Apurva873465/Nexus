@@ -1,0 +1,42 @@
+# Nexus backend - runtime dependencies
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+pydantic>=2.7,<3.0
+pydantic-settings>=2.3,<3.0
+SQLAlchemy>=2.0,<3.0
+httpx>=0.27,<1.0
+# At-rest encryption of provider API keys stored in the git-ignored .env
+# (Fernet: AES-128-CBC + HMAC-SHA256). See core/security/cipher.py.
+cryptography>=42.0,<47.0
+# IANA timezone database (Windows has no system tzdata) - used by the
+# current_time tool and any timezone-aware scheduling.
+tzdata>=2024.1
+# --- Phase 5: tool execution & automation workers ---
+# Desktop automation worker (mouse/keyboard/screenshot).
+pyautogui>=0.9.54
+# Browser automation worker (drives a bundled Chromium).
+playwright>=1.40
+# --- Phase 6: video & media studio ---
+# Text-to-speech for automated video voiceovers (online neural voices, no API
+# key). Optional at runtime: the TTS provider reports itself unavailable when
+# this package is missing, and the media engine keeps working without it.
+edge-tts>=6.1
+# --- Phase 7: image generation & editing studio ---
+# Pillow is the core image engine; numpy backs the array bridge and the
+# chroma-key background removal. Both are required.
+Pillow>=10.0
+numpy>=1.26
+# OpenCV enables grabCut background removal, inpainting and outpainting. It is
+# optional: the engine reports those features unavailable when it is missing
+# and every other image operation keeps working.
+opencv-python-headless>=4.8
+# --- Phase 9: document & productivity studio ---
+# Rich documents (DOCX) and structured reads.
+python-docx>=1.1
+# Spreadsheets (XLSX).
+openpyxl>=3.1
+# Presentations (PPTX).
+python-pptx>=0.6.23
+# PDF writing (ReportLab) and reading (pypdf).
+reportlab>=4.0
+pypdf>=4.2

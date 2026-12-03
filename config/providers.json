@@ -1,0 +1,99 @@
+{
+  "default_provider": "groq",
+  "task_models": {
+    "default": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "fast": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "reasoning": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b"
+    },
+    "coding": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b"
+    }
+  },
+  "providers": [
+    {
+      "id": "ollama",
+      "label": "Ollama (local)",
+      "type": "ollama",
+      "base_url": "http://127.0.0.1:11434",
+      "enabled": true,
+      "default_model": "qwen3:0.6b",
+      "capabilities": [
+        "chat",
+        "stream",
+        "models",
+        "tools"
+      ],
+      "extra_headers": {}
+    },
+    {
+      "id": "groq",
+      "label": "Groq",
+      "type": "openai",
+      "base_url": "https://api.groq.com/openai/v1",
+      "api_key_env": "GROQ_API_KEY",
+      "enabled": true,
+      "capabilities": [
+        "chat",
+        "stream",
+        "models",
+        "tools"
+      ],
+      "extra_headers": {}
+    },
+    {
+      "id": "openrouter",
+      "label": "OpenRouter",
+      "type": "openai",
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "enabled": true,
+      "capabilities": [
+        "chat",
+        "stream",
+        "models",
+        "tools"
+      ],
+      "extra_headers": {
+        "HTTP-Referer": "https://localhost/nexus",
+        "X-Title": "Nexus"
+      }
+    },
+    {
+      "id": "freellm",
+      "label": "FreeLLM",
+      "type": "openai",
+      "base_url": "",
+      "api_key_env": "FREELM_API_KEY",
+      "enabled": false,
+      "capabilities": [
+        "chat",
+        "stream",
+        "models"
+      ],
+      "extra_headers": {}
+    },
+    {
+      "id": "custom",
+      "label": "Custom (OpenAI-compatible)",
+      "type": "openai",
+      "base_url": "",
+      "api_key_env": "CUSTOM_API_KEY",
+      "enabled": false,
+      "capabilities": [
+        "chat",
+        "stream",
+        "models"
+      ],
+      "extra_headers": {}
+    }
+  ]
+}

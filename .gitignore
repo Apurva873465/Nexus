@@ -1,0 +1,94 @@
+# ===== Nexus .gitignore =====
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Secrets / environment (NEVER commit these) ---
+.env
+.env.*
+!.env.example
+*.local.env
+*.local
+keys.md
+**/keys.md
+secrets/
+secret/
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+id_rsa*
+*cookies*.json
+credentials*.json
+service-account*.json
+*_api_key*
+*api_keys*
+
+# --- Node / frontend ---
+node_modules/
+app/frontend/dist/
+app/frontend/.vite/
+app/frontend/node_modules/
+npm-debug.log*
+*.tsbuildinfo
+.npm/
+
+# --- Rust / Tauri ---
+target/
+app/desktop/src-tauri/target/
+
+# --- Local cache (redirected to D:) ---
+.cache/
+
+# --- Generated outputs (keep structure markers only) ---
+outputs/**
+!outputs/**/
+!outputs/**/.gitkeep
+
+models/**
+!models/**/
+!models/**/.gitkeep
+
+logs/**
+!logs/**/
+!logs/**/.gitkeep
+
+# --- Database (keep the folder, ignore runtime db files) ---
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+database/*.db-journal
+database/*.sqlite3-wal
+database/*.sqlite3-shm
+
+# --- Backups (runtime archives, never committed) ---
+backups/**
+!backups/**/
+!backups/**/.gitkeep
+
+# --- Autonomy runtime stores + plugin ecosystem (Phase 13) ---
+database/autonomy_jobs.json
+database/autonomy_schedules.json
+plugins/**
+!plugins/**/
+!plugins/**/.gitkeep
+
+# --- OS / editor ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.trae/
+.vscode/*
+!.vscode/extensions.json
+*.log
+*.tmp
+*.bak

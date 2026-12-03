@@ -1,0 +1,5 @@
+# Prefer dependency versions that are compatible with the crate's declared
+# `rust-version` (1.89) when the newest release requires a newer toolchain.
+# Requires the v3 resolver (see Cargo.toml `[workspace] resolver = "3"`).
+[resolver]
+incompatible-rust-versions = "fallback"
